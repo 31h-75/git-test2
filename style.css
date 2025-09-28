@@ -4,3 +4,10 @@ h1 {
     width: 60px;
     height: 35px;
 }
+
+div {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    border-radius: 15px;
+}
